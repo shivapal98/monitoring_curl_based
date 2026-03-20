@@ -1,0 +1,509 @@
+{
+  "targets": [
+    "https://grafana-playground-shec.hrs.io/"
+  ],
+  "history": {
+    "https://grafana-playground-shec.hrs.io/": [
+      {
+        "timestamp": "2026-02-23T07:17:13.947Z",
+        "status": 200,
+        "latency": 1570
+      },
+      {
+        "timestamp": "2026-02-23T07:17:15.940Z",
+        "status": 200,
+        "latency": 1712
+      },
+      {
+        "timestamp": "2026-02-23T07:17:20.000Z",
+        "status": 200,
+        "latency": 1681
+      },
+      {
+        "timestamp": "2026-02-23T07:17:21.976Z",
+        "status": 200,
+        "latency": 1414
+      },
+      {
+        "timestamp": "2026-02-23T07:17:23.989Z",
+        "status": 200,
+        "latency": 1404
+      },
+      {
+        "timestamp": "2026-02-23T07:17:25.992Z",
+        "status": 200,
+        "latency": 1381
+      },
+      {
+        "timestamp": "2026-02-23T07:17:27.998Z",
+        "status": 200,
+        "latency": 1357
+      },
+      {
+        "timestamp": "2026-02-23T07:17:30.011Z",
+        "status": 200,
+        "latency": 1381
+      },
+      {
+        "timestamp": "2026-02-23T07:17:32.016Z",
+        "status": 200,
+        "latency": 1359
+      },
+      {
+        "timestamp": "2026-02-23T07:17:34.028Z",
+        "status": 200,
+        "latency": 1316
+      },
+      {
+        "timestamp": "2026-02-23T07:17:36.031Z",
+        "status": 200,
+        "latency": 1379
+      },
+      {
+        "timestamp": "2026-02-23T07:17:38.038Z",
+        "status": 200,
+        "latency": 1499
+      },
+      {
+        "timestamp": "2026-02-23T07:17:40.044Z",
+        "status": 200,
+        "latency": 1412
+      },
+      {
+        "timestamp": "2026-02-23T07:17:42.052Z",
+        "status": 200,
+        "latency": 1377
+      },
+      {
+        "timestamp": "2026-02-23T07:17:44.067Z",
+        "status": 200,
+        "latency": 1345
+      },
+      {
+        "timestamp": "2026-02-23T07:17:46.074Z",
+        "status": 200,
+        "latency": 1356
+      },
+      {
+        "timestamp": "2026-02-23T07:17:48.086Z",
+        "status": 200,
+        "latency": 1393
+      },
+      {
+        "timestamp": "2026-02-23T07:17:50.089Z",
+        "status": 200,
+        "latency": 1336
+      },
+      {
+        "timestamp": "2026-02-23T07:17:52.103Z",
+        "status": 200,
+        "latency": 1322
+      },
+      {
+        "timestamp": "2026-02-23T07:17:54.118Z",
+        "status": 200,
+        "latency": 1325
+      },
+      {
+        "timestamp": "2026-02-23T07:17:56.123Z",
+        "status": 200,
+        "latency": 1304
+      },
+      {
+        "timestamp": "2026-02-23T07:17:58.123Z",
+        "status": 200,
+        "latency": 1309
+      },
+      {
+        "timestamp": "2026-02-23T07:18:00.126Z",
+        "status": 200,
+        "latency": 1315
+      },
+      {
+        "timestamp": "2026-02-23T07:18:02.137Z",
+        "status": 200,
+        "latency": 1623
+      },
+      {
+        "timestamp": "2026-02-23T07:18:04.145Z",
+        "status": 200,
+        "latency": 1314
+      },
+      {
+        "timestamp": "2026-02-23T07:18:06.148Z",
+        "status": 200,
+        "latency": 1321
+      },
+      {
+        "timestamp": "2026-02-23T07:18:08.162Z",
+        "status": 200,
+        "latency": 1306
+      },
+      {
+        "timestamp": "2026-02-23T07:18:10.175Z",
+        "status": 200,
+        "latency": 1318
+      },
+      {
+        "timestamp": "2026-02-23T07:18:12.191Z",
+        "status": 200,
+        "latency": 1372
+      },
+      {
+        "timestamp": "2026-02-23T07:18:14.195Z",
+        "status": 200,
+        "latency": 1321
+      },
+      {
+        "timestamp": "2026-02-23T07:18:16.206Z",
+        "status": 200,
+        "latency": 1398
+      },
+      {
+        "timestamp": "2026-02-23T07:18:18.220Z",
+        "status": 200,
+        "latency": 1503
+      },
+      {
+        "timestamp": "2026-02-23T07:18:20.231Z",
+        "status": 200,
+        "latency": 1334
+      },
+      {
+        "timestamp": "2026-02-23T07:18:22.243Z",
+        "status": 200,
+        "latency": 1470
+      },
+      {
+        "timestamp": "2026-02-23T07:18:24.246Z",
+        "status": 200,
+        "latency": 1388
+      },
+      {
+        "timestamp": "2026-02-23T07:18:26.254Z",
+        "status": 200,
+        "latency": 1316
+      },
+      {
+        "timestamp": "2026-02-23T07:18:28.257Z",
+        "status": 200,
+        "latency": 1600
+      },
+      {
+        "timestamp": "2026-02-23T07:18:30.262Z",
+        "status": 200,
+        "latency": 1292
+      },
+      {
+        "timestamp": "2026-02-23T07:18:32.275Z",
+        "status": 200,
+        "latency": 1394
+      },
+      {
+        "timestamp": "2026-02-23T07:18:34.285Z",
+        "status": 200,
+        "latency": 1362
+      },
+      {
+        "timestamp": "2026-02-23T07:18:36.293Z",
+        "status": 200,
+        "latency": 1355
+      },
+      {
+        "timestamp": "2026-02-23T07:18:38.301Z",
+        "status": 200,
+        "latency": 1307
+      },
+      {
+        "timestamp": "2026-02-23T07:18:40.316Z",
+        "status": 200,
+        "latency": 1318
+      },
+      {
+        "timestamp": "2026-02-23T07:18:42.324Z",
+        "status": 200,
+        "latency": 1303
+      },
+      {
+        "timestamp": "2026-02-23T07:18:44.327Z",
+        "status": 200,
+        "latency": 1308
+      },
+      {
+        "timestamp": "2026-02-23T07:18:46.333Z",
+        "status": 200,
+        "latency": 1362
+      },
+      {
+        "timestamp": "2026-02-23T07:18:48.339Z",
+        "status": 200,
+        "latency": 1306
+      },
+      {
+        "timestamp": "2026-02-23T07:18:50.344Z",
+        "status": 200,
+        "latency": 1318
+      },
+      {
+        "timestamp": "2026-02-23T07:18:52.355Z",
+        "status": 200,
+        "latency": 1313
+      },
+      {
+        "timestamp": "2026-02-23T07:18:54.360Z",
+        "status": 200,
+        "latency": 1338
+      },
+      {
+        "timestamp": "2026-02-23T07:18:56.369Z",
+        "status": 200,
+        "latency": 1328
+      },
+      {
+        "timestamp": "2026-02-23T07:18:58.375Z",
+        "status": 200,
+        "latency": 1348
+      },
+      {
+        "timestamp": "2026-02-23T07:19:00.376Z",
+        "status": 200,
+        "latency": 1336
+      },
+      {
+        "timestamp": "2026-02-23T07:19:02.378Z",
+        "status": 200,
+        "latency": 1743
+      },
+      {
+        "timestamp": "2026-02-23T07:19:04.384Z",
+        "status": 200,
+        "latency": 1615
+      },
+      {
+        "timestamp": "2026-02-23T07:19:06.389Z",
+        "status": 200,
+        "latency": 1324
+      },
+      {
+        "timestamp": "2026-02-23T07:19:08.402Z",
+        "status": 200,
+        "latency": 1308
+      },
+      {
+        "timestamp": "2026-02-23T07:19:10.404Z",
+        "status": 200,
+        "latency": 1303
+      },
+      {
+        "timestamp": "2026-02-23T07:19:12.405Z",
+        "status": 200,
+        "latency": 1308
+      },
+      {
+        "timestamp": "2026-02-23T07:19:14.417Z",
+        "status": 200,
+        "latency": 1335
+      },
+      {
+        "timestamp": "2026-02-23T07:19:16.419Z",
+        "status": 200,
+        "latency": 1313
+      },
+      {
+        "timestamp": "2026-02-23T07:19:18.425Z",
+        "status": 200,
+        "latency": 1306
+      },
+      {
+        "timestamp": "2026-02-23T07:19:20.433Z",
+        "status": 200,
+        "latency": 1307
+      },
+      {
+        "timestamp": "2026-02-23T07:19:22.446Z",
+        "status": 200,
+        "latency": 1306
+      },
+      {
+        "timestamp": "2026-02-23T07:19:24.451Z",
+        "status": 200,
+        "latency": 1308
+      },
+      {
+        "timestamp": "2026-02-23T07:19:26.467Z",
+        "status": 200,
+        "latency": 1314
+      },
+      {
+        "timestamp": "2026-02-23T07:19:28.472Z",
+        "status": 200,
+        "latency": 1309
+      },
+      {
+        "timestamp": "2026-02-23T07:19:30.481Z",
+        "status": 200,
+        "latency": 1309
+      },
+      {
+        "timestamp": "2026-02-23T07:19:32.495Z",
+        "status": 200,
+        "latency": 1402
+      },
+      {
+        "timestamp": "2026-02-23T07:19:34.502Z",
+        "status": 200,
+        "latency": 1361
+      },
+      {
+        "timestamp": "2026-02-23T07:19:36.512Z",
+        "status": 200,
+        "latency": 1417
+      },
+      {
+        "timestamp": "2026-02-23T07:19:38.524Z",
+        "status": 200,
+        "latency": 1340
+      },
+      {
+        "timestamp": "2026-02-23T07:19:40.537Z",
+        "status": 200,
+        "latency": 1329
+      },
+      {
+        "timestamp": "2026-02-23T07:19:42.550Z",
+        "status": 200,
+        "latency": 1323
+      },
+      {
+        "timestamp": "2026-02-23T07:19:44.558Z",
+        "status": 200,
+        "latency": 1325
+      },
+      {
+        "timestamp": "2026-02-23T07:19:46.565Z",
+        "status": 200,
+        "latency": 1351
+      },
+      {
+        "timestamp": "2026-02-23T07:19:48.565Z",
+        "status": 200,
+        "latency": 1462
+      },
+      {
+        "timestamp": "2026-02-23T07:19:50.575Z",
+        "status": 200,
+        "latency": 1315
+      },
+      {
+        "timestamp": "2026-02-23T07:19:52.577Z",
+        "status": 200,
+        "latency": 1307
+      },
+      {
+        "timestamp": "2026-02-23T07:19:54.582Z",
+        "status": 200,
+        "latency": 1311
+      },
+      {
+        "timestamp": "2026-02-23T07:19:56.585Z",
+        "status": 200,
+        "latency": 1343
+      },
+      {
+        "timestamp": "2026-02-23T07:19:58.585Z",
+        "status": 200,
+        "latency": 1307
+      },
+      {
+        "timestamp": "2026-02-23T07:20:00.586Z",
+        "status": 200,
+        "latency": 1482
+      },
+      {
+        "timestamp": "2026-02-23T07:20:02.596Z",
+        "status": 200,
+        "latency": 1317
+      },
+      {
+        "timestamp": "2026-02-23T07:20:04.598Z",
+        "status": 200,
+        "latency": 1638
+      },
+      {
+        "timestamp": "2026-02-23T07:20:06.607Z",
+        "status": 200,
+        "latency": 1670
+      },
+      {
+        "timestamp": "2026-02-23T07:20:08.613Z",
+        "status": 200,
+        "latency": 1302
+      },
+      {
+        "timestamp": "2026-02-23T07:20:10.614Z",
+        "status": 200,
+        "latency": 1315
+      },
+      {
+        "timestamp": "2026-02-23T07:20:12.626Z",
+        "status": 200,
+        "latency": 1312
+      },
+      {
+        "timestamp": "2026-02-23T07:20:14.637Z",
+        "status": 200,
+        "latency": 1346
+      },
+      {
+        "timestamp": "2026-02-23T07:20:16.642Z",
+        "status": 200,
+        "latency": 1335
+      },
+      {
+        "timestamp": "2026-02-23T07:20:18.649Z",
+        "status": 200,
+        "latency": 1324
+      },
+      {
+        "timestamp": "2026-02-23T07:20:20.659Z",
+        "status": 200,
+        "latency": 1325
+      },
+      {
+        "timestamp": "2026-02-23T07:20:22.658Z",
+        "status": 200,
+        "latency": 1310
+      },
+      {
+        "timestamp": "2026-02-23T07:20:24.662Z",
+        "status": 200,
+        "latency": 1313
+      },
+      {
+        "timestamp": "2026-02-23T07:20:26.664Z",
+        "status": 200,
+        "latency": 1328
+      },
+      {
+        "timestamp": "2026-02-23T07:20:28.678Z",
+        "status": 200,
+        "latency": 1311
+      },
+      {
+        "timestamp": "2026-02-23T07:20:30.685Z",
+        "status": 200,
+        "latency": 1344
+      },
+      {
+        "timestamp": "2026-02-23T07:20:32.691Z",
+        "status": 200,
+        "latency": 1308
+      },
+      {
+        "timestamp": "2026-02-23T07:20:34.704Z",
+        "status": 200,
+        "latency": 1319
+      }
+    ]
+  }
+}
